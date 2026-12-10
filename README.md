@@ -1,3 +1,19 @@
+# A support containing a loop has a realization with eigenvalue 1
+
+## Original statement
+
+Let $E\subseteq[n]\times[n]$ contain a loop $(r,r)$. Then there is a real matrix $A\in\mathcal M(E)$ (exact support $E$) with $\det(I-A)=0$, i.e. $1$ is an eigenvalue of $A$.
+
+## Source or original work
+
+The cited manuscript, version 3.
+
+## Definitions and assumptions
+
+$E$ contains a loop $(r,r)$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
