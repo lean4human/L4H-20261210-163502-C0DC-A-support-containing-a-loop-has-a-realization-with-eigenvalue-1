@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-163502-C0DC-A-support-containing-a-loop-has-a-realization-with-eigenvalue-1",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $E\\subseteq[n]\\times[n]$ contain a loop $(r,r)$. Then there is a real matrix $A\\in\\mathcal M(E)$ (exact support $E$) with $\\det(I-A)=0$, i.e. $1$ is an eigenvalue of $A$.",
+          "title": "A support containing a loop has a realization with eigenvalue 1",
+          "value": "It is the tool for building commuting witnesses showing that disconnected supports cannot require nSSP.\n\nPerturb a realization: $\\det(I-\\epsilon N-te_re_r^T)$ is affine in $t$, so $t$ can be chosen to make it vanish while keeping all prescribed entries nonzero."
+        },
+        "zh": {
+          "statement": "设 $E\\subseteq[n]\\times[n]$ 含圈 $(r,r)$。则存在实矩阵 $A\\in\\mathcal M(E)$(支撑恰为 $E$)使 $\\det(I-A)=0$,即 $1$ 是 $A$ 的特征值。",
+          "title": "含圈的支撑有特征值为 1 的实现",
+          "value": "它用于构造可交换的反例矩阵,说明不连通支撑不能要求 nSSP。\n\n对某个实现作扰动:$\\det(I-\\epsilon N-te_re_r^T)$ 关于 $t$ 是仿射的,可取 $t$ 使其为零,同时保持所有指定位置非零。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 146–147",
+        "path": "README.md",
+        "prior_credit": "Ma and Zhang.",
+        "revision": "3f304decece67816fc2590ae2a5da3b28519a1c7",
+        "sha256": "cf7ad50921810aef704d9c307cc3c55bc0d7e049b3d90e3eb11226fbecb95e2c"
+      },
+      "state": "preparing",
+      "target_digest": "d9c3e57863ad90ab38c28a83b3715e8662108f652726324ec5373e734858fc3d"
+    }
+  }
 }
