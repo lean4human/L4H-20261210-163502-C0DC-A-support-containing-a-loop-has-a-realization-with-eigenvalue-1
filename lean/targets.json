@@ -24,6 +24,30 @@
           "value": "它用于构造可交换的反例矩阵,说明不连通支撑不能要求 nSSP。\n\n对某个实现作扰动:$\\det(I-\\epsilon N-te_re_r^T)$ 关于 $t$ 是仿射的,可取 $t$ 使其为零,同时保持所有指定位置非零。"
         }
       },
+      "review": {
+        "boundary_cases": "$n=1$, $E=\\{(1,1)\\}$: $A=(1)$. Without a loop the claim can fail (e.g. $E=\\emptyset$, $n\\ge1$: only $A=0$).",
+        "correspondence": {
+          "conclusion": "Some $A\\in\\mathcal M(E)$ has eigenvalue 1.",
+          "correspondence": "The hypothesis `∃ r, (r, r) ∈ E` is 'contains a loop'. The conclusion asks for an exact-support real realisation with `(1 - A).det = 0`. Over ℝ this is equivalent to 1 being a real eigenvalue, i.e. a nonzero real fixed vector, which is how Lemma 6 uses it. It is also exactly the criterion used in the source proof. The quantification over all n and every such E matches 'every finite real exact support containing a loop'.",
+          "definitions": "A realization of support $E$ is $A\\in\\mathcal M(E)$ (exact support). Eigenvalue 1 means $\\det(I-A)=0$, equivalently $Av=v$ for some real $v\\ne0$.",
+          "hypotheses": "$E$ contains a loop $(r,r)$.",
+          "reviewer": "site-review-ZkRKlyUYUk_ofUXv0LVGAsdak3AZU5UbNDeAtCJcyIQ",
+          "scope": "Original curated target direct-6ca28665c3606e9f35a6d6fc / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Let $E\\subseteq[n]\\times[n]$ contain a loop $(r,r)$. Then there is a real matrix $A\\in\\mathcal M(E)$ (exact support $E$) with $\\det(I-A)=0$, i.e. $1$ is an eigenvalue of $A$."
+        },
+        "dependencies": "Polynomial perturbation argument with $\\det(I-\\epsilon N-te_re_r^T)$ affine in $t$.",
+        "domains": "$n\\in\\mathbb N$, $E\\subseteq[n]\\times[n]$, $A$ real.",
+        "evidence": {
+          "audit_sha256": "ea77162f14be3199ff41e291a44b36c46cf46458553541874b7e9b4d5734bf9f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "11847f2f353d6f3faf36324006e106eabc17e48031c2dee8f592ff93d42a96c8"
+        },
+        "nonvacuity": "Any $E$ containing a loop, e.g. $\\{(1,1)\\}$.",
+        "preparer": "site-publication-3f304decece67816fc2590ae2a5da3b28519a1c7",
+        "reviewer": "site-review-ZkRKlyUYUk_ofUXv0LVGAsdak3AZU5UbNDeAtCJcyIQ",
+        "source_sha256": "cf7ad50921810aef704d9c307cc3c55bc0d7e049b3d90e3eb11226fbecb95e2c",
+        "target_digest": "d9c3e57863ad90ab38c28a83b3715e8662108f652726324ec5373e734858fc3d"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "3f304decece67816fc2590ae2a5da3b28519a1c7",
         "sha256": "cf7ad50921810aef704d9c307cc3c55bc0d7e049b3d90e3eb11226fbecb95e2c"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "d9c3e57863ad90ab38c28a83b3715e8662108f652726324ec5373e734858fc3d"
     }
   }
